@@ -66,3 +66,7 @@ Firmware upload uses the usual 32u4 "1200-baud touch" to enter the bootloader, t
 - `Sources/GlowCore`: protocol, POSIX serial port, USB discovery (no UI)
 - `Sources/GlowControl`: SwiftUI app
 - `Tests/GlowCoreTests`: protocol and serial tests
+
+## License
+
+MIT. See [LICENSE](LICENSE).
